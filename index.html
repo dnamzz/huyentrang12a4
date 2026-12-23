@@ -1,0 +1,207 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Website cá nhân - Huyền Trang</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #fff5f8;
+    color: #67495a;
+}
+
+/* MENU */
+header {
+    background: #f5c9da;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    color: #a64d76;
+}
+
+nav a {
+    text-decoration: none;
+    color: #75445c;
+    margin: 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: white;
+}
+
+/* TRANG CHỦ */
+.banner {
+    text-align: center;
+    padding: 40px;
+}
+
+.banner img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 6px solid #f5c9da;
+}
+
+.banner h2 {
+    color: #d46d99;
+    font-size: 30px;
+}
+
+/* NỘI DUNG */
+section {
+    padding: 35px;
+    margin: 25px auto;
+    max-width: 900px;
+    background: white;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 3px 12px #f1d6e1;
+}
+
+h2 {
+    color: #cf6d98;
+}
+
+/* SỞ THÍCH */
+.hobby {
+    display: inline-block;
+    background: #ffe7ef;
+    padding: 20px;
+    margin: 10px;
+    border-radius: 15px;
+    width: 180px;
+}
+
+/* VIDEO */
+video {
+    width: 80%;
+    max-width: 650px;
+    border-radius: 15px;
+}
+
+/* HÌNH ẢNH */
+.gallery img {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    margin: 10px;
+    border-radius: 15px;
+    transition: 0.4s;
+}
+
+.gallery img:hover {
+    transform: scale(1.08);
+}
+
+/* CHÂN TRANG */
+footer {
+    background: #f5c9da;
+    text-align: center;
+    padding: 25px;
+    color: #75445c;
+}
+
+/* HIỆU ỨNG */
+section {
+    animation: fadeIn 1.2s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🌸 WEBSITE GIỚI THIỆU BẢN THÂN 🌸</h1>
+    <nav>
+        <a href="#home">Trang chủ</a>
+        <a href="#about">Giới thiệu</a>
+        <a href="#hobby">Sở thích</a>
+        <a href="#video">Video</a>
+        <a href="#image">Hình ảnh</a>
+    </nav>
+</header>
+
+<div class="banner" id="home">
+    <img src="avatar.jpg" alt="Ảnh đại diện">
+    <h2>Xin chào! Mình là Huyền Trang 💗</h2>
+    <p>Chào mừng bạn đến với website cá nhân của mình!</p>
+</div>
+
+<section id="about">
+    <h2>🌷 GIỚI THIỆU BẢN THÂN</h2>
+    <p><b>Họ và tên:</b> Nguyễn Thị Huyền Trang</p>
+    <p><b>Trường:</b> THPT Phúc Thọ</p>
+    <p><b>Lớp:</b> 12A4</p>
+    <p><b>Tính cách:</b> Vui vẻ, hòa đồng, thân thiện.</p>
+    <p>
+        Mình là một người yêu thích khám phá những điều mới mẻ,
+        luôn muốn học hỏi và lưu giữ những khoảnh khắc đẹp
+        trong cuộc sống.
+    </p>
+</section>
+
+<section id="hobby">
+    <h2>🎀 SỞ THÍCH CỦA MÌNH</h2>
+
+    <div class="hobby">
+        <h3>🎧 Nghe nhạc</h3>
+        <p>Thư giãn với âm nhạc.</p>
+    </div>
+
+    <div class="hobby">
+        <h3>📸 Chụp ảnh</h3>
+        <p>Lưu giữ kỷ niệm đẹp.</p>
+    </div>
+
+    <div class="hobby">
+        <h3>✈️ Du lịch</h3>
+        <p>Khám phá những vùng đất mới.</p>
+    </div>
+</section>
+
+<section id="video">
+    <h2>🎬 VIDEO GIỚI THIỆU</h2>
+    <p>Một số khoảnh khắc đáng nhớ của mình.</p>
+
+    <video controls>
+        <source src="video.mp4" type="video/mp4">
+        Trình duyệt không hỗ trợ video.
+    </video>
+</section>
+
+<section id="image">
+    <h2>📷 ALBUM HÌNH ẢNH</h2>
+
+    <div class="gallery">
+        <img src="anh1.jpg" alt="Ảnh 1">
+        <img src="anh2.jpg" alt="Ảnh 2">
+        <img src="anh3.jpg" alt="Ảnh 3">
+    </div>
+</section>
+
+<footer>
+    <h3>💗 CẢM ƠN BẠN ĐÃ GHÉ THĂM WEBSITE 💗</h3>
+    <p>Nguyễn Thị Huyền Trang - 12A4</p>
+    <p>THPT Phúc Thọ | 2026</p>
+</footer>
+
+</body>
+</html>
